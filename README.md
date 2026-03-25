@@ -1,28 +1,24 @@
+# Jeu de Point
 
- Jeu de points (Dots) 
- 
-Le jeu Dots est un classique de cour d'école joué sur papier quadrillé.
+## Description
+Jeu de stratégie où deux joueurs s'affrontent pour capturer des points en formant des rectangles.
 
-## Objectif
-Capturer un maximum de points adverses en les enfermant à l'intérieur d'un carré ou d'un rectangle formé par vos propres points.
-Déroulement
-Les deux joueurs alternent à tour de rôle. À chaque tour, un joueur place un point sur une intersection libre de la grille. Si les points d'un joueur forment un rectangle ou un carré complet sur le bord — quelle que soit la taille — et qu'il y a des points adverses strictement à l'intérieur, ces points sont capturés et comptabilisés comme score.
-Fin de partie
-La partie se termine quand toute la grille est remplie. Le joueur ayant capturé le plus de points adverses gagne.
-Modes disponibles
+## 🎨 Caractéristiques
+- Interface dark moderne
+- Couleurs orange et violet
+- Mode 2 joueurs local
+- Mode contre l'IA (3 niveaux de difficulté)
+- Grille 24×18
+- Animations fluides
 
-Local : deux joueurs sur le même appareil
-Bot Facile : l'IA joue aléatoirement
-Bot Normal : l'IA capture si possible, bloque les menaces, se positionne intelligemment
-Bot Difficile : l'IA analyse tous les rectangles possibles, maximise ses captures, anticipe les menaces et prépare ses coups à l'avance
-
-
-
-##  Installation
+## 🚀 Installation
 
 ```bash
-git clone https://github.com/AndrianinaStanny/JeuDePoint.git
-cd JeuDePoint
+# Cloner le projet
+git clone https://github.com/Stephane-debu/jeudepoint.git
+
+# Installer les dépendances
 npm install
+
+# Lancer l'application
 npx expo start
-```
